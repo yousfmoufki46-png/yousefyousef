@@ -1,0 +1,25 @@
+{
+  "name": "layer-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "bot",
+    "backend",
+    "dashboard"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "start": "node bot/index.js",
+    "dev": "node --watch bot/index.js",
+    "deploy": "node scripts/deploy-commands.js",
+    "invite": "node scripts/invite-url.js",
+    "test": "node --test",
+    "api": "node backend/src/server.js",
+    "web": "npm run dev -w @layer/dashboard",
+    "build": "npm run build -w @layer/dashboard"
+  }
+}
