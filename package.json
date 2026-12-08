@@ -1,25 +1,16 @@
 {
-  "name": "layer-bot",
+  "name": "@layer/dashboard",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "workspaces": [
-    "shared",
-    "bot",
-    "backend",
-    "dashboard"
-  ],
-  "engines": {
-    "node": ">=20.19.0"
+  "scripts": { "dev": "vite", "build": "vite build" },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.2.0",
+    "@fontsource-variable/instrument-sans": "^5.2.0",
+    "lucide-react": "^1.89.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
   },
-  "scripts": {
-    "start": "node bot/index.js",
-    "dev": "node --watch bot/index.js",
-    "deploy": "node scripts/deploy-commands.js",
-    "invite": "node scripts/invite-url.js",
-    "test": "node --test",
-    "api": "node backend/src/server.js",
-    "web": "npm run dev -w @layer/dashboard",
-    "build": "npm run build -w @layer/dashboard"
-  }
+  "devDependencies": { "@vitejs/plugin-react": "^6.3.1", "vite": "^8.4.2" }
 }
